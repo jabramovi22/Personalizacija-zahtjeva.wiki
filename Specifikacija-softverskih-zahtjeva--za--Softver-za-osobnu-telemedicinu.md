@@ -166,4 +166,10 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 ## Ostalo 
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 # Skice Zaslona
+### Skica zaslona za prijavu
+![prijava](https://github.com/jabramovi22/Personalizacija-zahtjeva/assets/162358299/24da70bc-05d5-431c-98b4-b460b073b4ce)
+### Skica Zaslona za registraciju
+![registracija](https://github.com/jabramovi22/Personalizacija-zahtjeva/assets/162358299/67400855-8a53-4400-8fc6-ed6719280daa)
+### Skica Izvještaja
+![izvješće](https://github.com/jabramovi22/Personalizacija-zahtjeva/assets/162358299/44f8738c-57f1-4d36-a10e-0f836576d03c)
 
